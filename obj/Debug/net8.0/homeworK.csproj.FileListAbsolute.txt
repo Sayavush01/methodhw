@@ -1,0 +1,14 @@
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\bin\Debug\net8.0\homeworK.exe
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\bin\Debug\net8.0\homeworK.deps.json
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\bin\Debug\net8.0\homeworK.runtimeconfig.json
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\bin\Debug\net8.0\homeworK.dll
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\bin\Debug\net8.0\homeworK.pdb
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\homeworK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\homeworK.AssemblyInfoInputs.cache
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\homeworK.AssemblyInfo.cs
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\homeworK.csproj.CoreCompileInputs.cache
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\homeworK.dll
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\refint\homeworK.dll
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\homeworK.pdb
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\homeworK.genruntimeconfig.cache
+C:\Users\Asus TUF\source\repos\homeworK\homeworK\obj\Debug\net8.0\ref\homeworK.dll
